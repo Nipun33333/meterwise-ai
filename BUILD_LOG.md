@@ -14,3 +14,10 @@
 **Learned:** Apply cache only to input kept on the primary model. The combined fixture estimates $6.288/month vs. an $11.20 baseline; individual savings cannot simply be added.
 **Still pending:** Full provider catalog, batch rates, web UI, AI workload intake, report storage and sharing, deployment, and real customer interviews.
 **Next:** Extend verified rates and connect a manual dashboard to the existing engine.
+
+## Day 3 — 2026-12-13
+**Hours worked:** Candidate hours not reported.
+**Shipped today:** AI-assisted Gemini server adapter, structured schema, inference markers, manual fallback, prompt documentation and five intake test cases.
+**Learned:** Unknown models must be rejected rather than silently substituted; budget reservation must fail closed before an API call.
+**Stuck on:** Durable budget reservation, Gemini credentials/model selection, full pricing catalog and web UI. New tests not yet executed; no live API call verified.
+**Tomorrow:** Integrate durable budget limits, report storage and web interface.
