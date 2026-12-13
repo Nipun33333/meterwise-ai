@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {validateIntake} from '../src/intake-schema.mjs';
+import {extractWorkload} from '../src/intake.mjs';
+const line={modelId:'gpt-6.2-sol',task:'chat',quality:'must stay frontier',requests:100,inputTokens:200,outputTokens:50,cacheFraction:0,batchFraction:0,inferred:['inputTokens']};
+test('valid intake preserves inferred fields',()=>assert.deepEqual(validateIntake({lines:[line]}),[line]));
+test('invalid fraction rejected',()=>assert.throws(()=>validateIntake({lines:[{...line,cacheFraction:1.1}]})));
+test('unknown model rejected',()=>assert.throws(()=>validateIntake({lines:[{...line,modelId:'unknown'}]})));
+test('no budget reservation means no API request',async()=>{let called=false;const result=await extractWorkload('support bot',{apiKey:'test',model:'test',fetcher:async()=>{called=true}});assert.equal(result.ok,false);assert.equal(called,false)});
+test('invalid JSON falls back to manual entry',async()=>{const result=await extractWorkload('support bot',{apiKey:'test',model:'test',reserve:async()=>true,fetcher:async()=>({ok:true,json:async()=>({candidates:[{content:{parts:[{text:'invalid'}]}}]})})});assert.equal(result.ok,false)});
