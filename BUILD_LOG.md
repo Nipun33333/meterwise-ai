@@ -21,3 +21,10 @@
 **Learned:** Unknown models must be rejected rather than silently substituted; budget reservation must fail closed before an API call.
 **Stuck on:** Durable budget reservation, Gemini credentials/model selection, full pricing catalog and web UI. New tests not yet executed; no live API call verified.
 **Tomorrow:** Integrate durable budget limits, report storage and web interface.
+
+## Day 4 — 2026-12-14
+**Hours worked:** Candidate hours not reported.
+**Shipped today:** AI-assisted Supabase migration for reports, leads and atomic usage counters; server-only REST storage adapter and per-IP intake reservation with a global daily budget ceiling.
+**Learned:** Atomic database reservations prevent concurrent requests from exceeding a configured budget; the reservation amount must conservatively cover the selected model's maximum billable usage.
+**Stuck on:** Migration not applied; credentials, trusted IP extraction, verified worst-case request cost, report sanitization, endpoint wiring, email, OG previews and live deployment remain pending. New code not executed or integration-tested.
+**Tomorrow:** Wire and test endpoints, finish pricing and UI, configure deployment and CI.
