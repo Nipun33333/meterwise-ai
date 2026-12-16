@@ -28,3 +28,17 @@
 **Learned:** Atomic database reservations prevent concurrent requests from exceeding a configured budget; the reservation amount must conservatively cover the selected model's maximum billable usage.
 **Stuck on:** Migration not applied; credentials, trusted IP extraction, verified worst-case request cost, report sanitization, endpoint wiring, email, OG previews and live deployment remain pending. New code not executed or integration-tested.
 **Tomorrow:** Wire and test endpoints, finish pricing and UI, configure deployment and CI.
+
+## Day 5 — 2026-12-15
+**Hours worked:** Not reported.
+**Shipped today:** No new commit verified for this date in the available run record.
+**Learned:** Repository inspection alone does not establish test or deployment readiness.
+**Stuck on:** CI, UI and deployment verification.
+**Tomorrow:** Continue implementation and documentation.
+
+## Day 6 — 2026-12-16
+**Hours worked:** Candidate hours not reported.
+**Shipped today:** AI-assisted landing copy, metrics plan and explicitly incomplete customer interview worksheet.
+**Learned:** Separate hypothetical funnel thresholds and mocked social proof from measured outcomes.
+**Stuck on:** Real interviews, remaining deliverables, UI, CI, provider coverage and live deployment; no tests executed in this run.
+**Tomorrow:** Verify submission readiness and report missing requirements without fabricating evidence.
