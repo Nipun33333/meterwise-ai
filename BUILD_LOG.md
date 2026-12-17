@@ -42,3 +42,10 @@
 **Learned:** Separate hypothetical funnel thresholds and mocked social proof from measured outcomes.
 **Stuck on:** Real interviews, remaining deliverables, UI, CI, provider coverage and live deployment; no tests executed in this run.
 **Tomorrow:** Verify submission readiness and report missing requirements without fabricating evidence.
+
+## Deadline review — 2026-12-17
+**Hours worked:** Candidate hours not reported.
+**Shipped today:** AI-assisted GitHub Actions workflow, test inventory and honest prototype README.
+**Learned:** Existing 15 test cases and two-provider catalog are not proof of a complete MVP; syntax checking is not type checking.
+**Stuck on:** Live deployment, full provider coverage, UI, endpoint wiring, remaining documentation and three real customer interviews. No verified deployment or green CI result at time of writing.
+**Tomorrow:** Outside assignment window; continue as portfolio work if desired.
